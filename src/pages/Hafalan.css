@@ -1,0 +1,589 @@
+
+/* ================= HALAMAN ================= */
+
+.hafalan-page {
+  padding: 8px;
+  min-height: 100vh;
+  background: #f8fafc;
+  color: #1e293b;
+  box-sizing: border-box;
+}
+
+.hafalan-page * {
+  box-sizing: border-box;
+}
+
+/* ================= HEADER ================= */
+
+.hafalan-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 24px;
+  margin-bottom: 25px;
+  border-radius: 16px;
+  color: white;
+  background: linear-gradient(135deg, #065f46, #059669);
+  box-shadow: 0 5px 18px rgba(5, 150, 105, 0.15);
+}
+
+.hafalan-header-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.15);
+  font-size: 25px;
+}
+
+.hafalan-header h1 {
+  margin: 0 0 7px;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.hafalan-header p {
+  margin: 0;
+  font-size: 13px;
+  color: #d1fae5;
+}
+
+/* ================= RINGKASAN ================= */
+
+.hafalan-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.hafalan-summary-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+}
+
+.summary-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  border-radius: 12px;
+  font-size: 23px;
+  font-weight: 700;
+}
+
+.summary-icon.purple {
+  color: #7c3aed;
+  background: #f3e8ff;
+}
+
+.summary-icon.blue {
+  color: #1d4ed8;
+  background: #dbeafe;
+}
+
+.summary-icon.green {
+  color: #15803d;
+  background: #dcfce7;
+}
+
+.summary-icon.yellow {
+  color: #b45309;
+  background: #fef3c7;
+}
+
+.hafalan-summary-card p {
+  margin: 0 0 5px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.hafalan-summary-card h2 {
+  margin: 0;
+  color: #1e293b;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+/* ================= GRAFIK ================= */
+
+.hafalan-chart-card {
+  padding: 24px;
+  margin-bottom: 25px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+}
+
+.hafalan-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.hafalan-section-heading h2 {
+  margin: 0 0 6px;
+  font-size: 18px;
+  color: #1e293b;
+}
+
+.hafalan-section-heading p {
+  margin: 0;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.hafalan-month-select {
+  min-width: 160px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+  color: #334155;
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+}
+
+.hafalan-chart {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.hafalan-chart-row {
+  display: grid;
+  grid-template-columns: minmax(140px, 220px) minmax(80px, 1fr) 95px;
+  align-items: center;
+  gap: 15px;
+}
+
+.hafalan-chart-label {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.hafalan-chart-label strong {
+  color: #334155;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.hafalan-chart-label span {
+  color: #059669;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.hafalan-bar-track {
+  width: 100%;
+  height: 16px;
+  overflow: hidden;
+  border-radius: 20px;
+  background: #ecfdf5;
+}
+
+.hafalan-bar {
+  height: 100%;
+  border-radius: 20px;
+  background: linear-gradient(90deg, #10b981, #059669);
+  transition: width 0.4s ease;
+}
+
+.hafalan-chart-date {
+  text-align: right;
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+.hafalan-chart-note {
+  margin-top: 25px;
+  padding: 12px 14px;
+  border-radius: 9px;
+  background: #f0fdf4;
+  color: #166534;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.hafalan-empty {
+  padding: 35px 20px;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* ================= JUDUL DATA ================= */
+
+.hafalan-data-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+}
+
+.hafalan-data-heading h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.hafalan-data-heading p {
+  margin: 6px 0 0;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+/* ================= TOMBOL ================= */
+
+.hafalan-button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 9px;
+  background: #059669;
+  color: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.hafalan-button:hover {
+  background: #047857;
+}
+
+.hafalan-button.danger {
+  background: #ef4444;
+}
+
+.hafalan-button.danger:hover {
+  background: #dc2626;
+}
+
+/* ================= FORM ================= */
+
+.hafalan-form-card {
+  padding: 24px;
+  margin-bottom: 22px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+}
+
+.hafalan-form-card h2 {
+  margin: 0 0 18px;
+  color: #1e293b;
+  font-size: 19px;
+}
+
+.hafalan-alert {
+  padding: 12px 14px;
+  margin-bottom: 18px;
+  border: 1px solid #fde68a;
+  border-radius: 9px;
+  background: #fffbeb;
+  color: #92400e;
+  font-size: 13px;
+}
+
+.hafalan-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.hafalan-form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.hafalan-form-field label {
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.hafalan-form-field input,
+.hafalan-form-field select {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: white;
+  color: #334155;
+  font-size: 14px;
+  outline: none;
+}
+
+.hafalan-form-field input:focus,
+.hafalan-form-field select:focus,
+.hafalan-month-select:focus {
+  border-color: #059669;
+  box-shadow: 0 0 0 3px rgba(5, 150, 105, 0.1);
+}
+
+.hafalan-form .hafalan-button {
+  align-self: end;
+  width: 100%;
+  min-height: 42px;
+}
+
+/* ================= TABEL ================= */
+
+.hafalan-table-card {
+  overflow: hidden;
+  margin-bottom: 20px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+}
+
+.hafalan-table-heading {
+  padding: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.hafalan-table-heading h2 {
+  margin: 0;
+  color: #1e293b;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.hafalan-table-heading p {
+  margin: 6px 0 0;
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.hafalan-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.hafalan-table {
+  width: 100%;
+  min-width: 750px;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.hafalan-table thead {
+  background: #f0fdf4;
+  color: #166534;
+}
+
+.hafalan-table th {
+  padding: 14px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 13px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.hafalan-table td {
+  padding: 14px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #475569;
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+.hafalan-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.hafalan-table .hafalan-name {
+  color: #1e293b;
+  font-weight: 600;
+}
+
+/* ================= STATUS ================= */
+
+.hafalan-status {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-done {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-process {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.status-pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+/* ================= AKSI ================= */
+
+.hafalan-actions {
+  min-width: 170px;
+}
+
+.hafalan-action {
+  padding: 6px 9px;
+  margin: 2px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.hafalan-action.approve {
+  background: #059669;
+}
+
+.hafalan-action.reject {
+  background: #ef4444;
+}
+
+.hafalan-action.edit {
+  background: #d97706;
+}
+
+.hafalan-action:hover {
+  opacity: 0.85;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .hafalan-page {
+    padding: 5px;
+  }
+
+  .hafalan-header {
+    padding: 18px;
+  }
+
+  .hafalan-header h1 {
+    font-size: 20px;
+  }
+
+  .hafalan-summary {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .hafalan-summary-card {
+    padding: 14px;
+    gap: 10px;
+  }
+
+  .summary-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 19px;
+  }
+
+  .hafalan-summary-card h2 {
+    font-size: 21px;
+  }
+
+  .hafalan-chart-card {
+    padding: 17px;
+  }
+
+  .hafalan-chart-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .hafalan-chart-date {
+    text-align: left;
+  }
+
+  .hafalan-section-heading {
+    align-items: flex-start;
+  }
+
+  .hafalan-month-select {
+    width: 100%;
+  }
+
+  .hafalan-form-card {
+    padding: 18px;
+  }
+
+  .hafalan-form {
+    grid-template-columns: 1fr;
+  }
+
+  .hafalan-data-heading {
+    padding: 16px;
+  }
+}
+
+/* ================= CETAK ================= */
+
+@media print {
+  body {
+    background: white !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .hafalan-page {
+    background: white !important;
+  }
+
+  .hafalan-header,
+  .hafalan-summary-card,
+  .hafalan-chart-card,
+  .hafalan-table-card {
+    box-shadow: none !important;
+  }
+
+  .hafalan-table {
+    width: 100% !important;
+    min-width: unset !important;
+    font-size: 12px !important;
+  }
+
+  .hafalan-table th,
+  .hafalan-table td {
+    border: 1px solid #999 !important;
+    padding: 8px !important;
+  }
+}

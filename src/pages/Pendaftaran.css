@@ -1,0 +1,235 @@
+
+.pendaftaran-page {
+  background: #e3e6ec;
+  min-height: 100vh;
+}
+
+.pendaftaran-container {
+  max-width: 950px;
+  margin: 35px auto;
+  padding: 0 20px 60px;
+}
+
+/* INTRO */
+.pendaftaran-intro {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.pendaftaran-label {
+  display: inline-block;
+  color: #059669;
+  background: #d1fae5;
+  padding: 7px 15px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: bold;
+  letter-spacing: 1.5px;
+}
+
+.pendaftaran-intro h2 {
+  color: #047857;
+  font-size: 26px;
+  margin: 15px 0 10px;
+}
+
+.pendaftaran-intro p {
+  max-width: 650px;
+  margin: auto;
+  color: #64748b;
+  line-height: 1.8;
+}
+
+/* GRID */
+.pendaftaran-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* CARD */
+.pendaftaran-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.pendaftaran-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(5, 150, 105, 0.1);
+}
+
+/* CARD HEADING */
+.pendaftaran-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding-bottom: 18px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.pendaftaran-card-icon {
+  width: 45px;
+  height: 45px;
+  background: #d1fae5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 11px;
+  font-size: 23px;
+  flex-shrink: 0;
+}
+
+.pendaftaran-card-heading h3 {
+  color: #047857;
+  font-size: 18px;
+  margin: 0 0 5px;
+}
+
+.pendaftaran-card-heading p {
+  color: #94a3b8;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* BIAYA */
+.biaya-item {
+  background: #f0fdf4;
+  padding: 17px;
+  border-radius: 10px;
+  margin-bottom: 13px;
+  border: 1px solid #d1fae5;
+}
+
+.biaya-item span {
+  color: #047857;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.biaya-item p {
+  color: #1e293b;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  margin: 8px 0 0;
+}
+
+/* SYARAT */
+.syarat-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.syarat-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 13px;
+}
+
+.syarat-check {
+  color: #059669;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.syarat-empty {
+  color: #94a3b8;
+  font-size: 14px;
+  font-style: italic;
+}
+
+/* ACTION */
+.pendaftaran-action {
+  margin-top: 25px;
+  background: linear-gradient(135deg, #ecfdf5, #d1fae5);
+  padding: 35px 20px;
+  border-radius: 15px;
+  text-align: center;
+  border: 1px solid #a7f3d0;
+}
+
+.action-icon {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.pendaftaran-action h3 {
+  color: #047857;
+  font-size: 22px;
+  margin: 0 0 10px;
+}
+
+.pendaftaran-action p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0 auto 22px;
+  max-width: 500px;
+}
+
+/* BUTTON */
+.pendaftaran-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 14px 25px;
+  background: #059669;
+  color: white;
+  text-decoration: none;
+  border-radius: 9px;
+  font-weight: bold;
+  font-size: 15px;
+  box-shadow: 0 4px 10px rgba(5, 150, 105, 0.2);
+  transition: all 0.3s ease;
+}
+
+.pendaftaran-button:hover {
+  background: #047857;
+  transform: translateY(-2px);
+}
+
+.pendaftaran-button[aria-disabled="true"] {
+  pointer-events: none;
+  opacity: 0.5;
+  box-shadow: none;
+}
+
+/* LOADING */
+.pendaftaran-loading {
+  background: white;
+  padding: 45px 20px;
+  text-align: center;
+  border-radius: 13px;
+  color: #64748b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 700px) {
+  .pendaftaran-container {
+    margin: 25px auto;
+    padding: 0 15px 40px;
+  }
+
+  .pendaftaran-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pendaftaran-intro h2 {
+    font-size: 22px;
+  }
+
+  .pendaftaran-card {
+    padding: 20px;
+  }
+}

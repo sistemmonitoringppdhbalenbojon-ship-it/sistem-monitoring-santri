@@ -1,0 +1,198 @@
+
+.kegiatan-page {
+  background: #e3e6ec;
+  min-height: 100vh;
+}
+
+.kegiatan-container {
+  max-width: 950px;
+  margin: 35px auto;
+  padding: 0 20px 60px;
+}
+
+/* INTRO */
+.kegiatan-intro {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.kegiatan-intro h2 {
+  color: #047857;
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.kegiatan-intro p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+/* CARD */
+.kegiatan-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* TAB */
+.kegiatan-tabs {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 28px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 18px;
+}
+
+.tab-button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 9px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  color: #475569;
+  background: #f1f5f9;
+  transition: all 0.3s ease;
+}
+
+.tab-button:hover {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.tab-button.active {
+  background: #059669;
+  color: white;
+  box-shadow: 0 4px 10px rgba(5, 150, 105, 0.2);
+}
+
+/* HEADING */
+.kegiatan-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.kegiatan-heading h3 {
+  color: #047857;
+  font-size: 19px;
+  margin: 0;
+}
+
+.kegiatan-heading span {
+  background: #d1fae5;
+  color: #047857;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* TABLE */
+.kegiatan-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.kegiatan-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.kegiatan-table thead {
+  background: #ecfdf5;
+}
+
+.kegiatan-table th {
+  color: #047857;
+  padding: 15px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.kegiatan-table td {
+  padding: 16px 15px;
+  border-bottom: 1px solid #f1f5f9;
+  color: #475569;
+  font-size: 14px;
+}
+
+.kegiatan-table tbody tr:hover {
+  background: #f8fffb;
+}
+
+.hari-badge {
+  display: inline-block;
+  background: #d1fae5;
+  color: #047857;
+  padding: 6px 12px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.jam-cell {
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+.nama-kegiatan {
+  font-weight: 500;
+}
+
+/* EMPTY */
+.kegiatan-empty {
+  text-align: center;
+  padding: 45px 20px;
+  background: #f8fafc;
+  border-radius: 12px;
+  color: #64748b;
+}
+
+.kegiatan-empty span {
+  font-size: 35px;
+}
+
+.kegiatan-empty h4 {
+  color: #334155;
+  margin: 12px 0 8px;
+}
+
+.kegiatan-empty p {
+  margin: 0;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .kegiatan-container {
+    margin: 25px auto;
+    padding: 0 15px 40px;
+  }
+
+  .kegiatan-card {
+    padding: 17px;
+  }
+
+  .kegiatan-tabs {
+    flex-direction: column;
+  }
+
+  .tab-button {
+    width: 100%;
+  }
+
+  .kegiatan-intro h2 {
+    font-size: 21px;
+  }
+
+  .kegiatan-table th,
+  .kegiatan-table td {
+    padding: 12px 10px;
+    font-size: 13px;
+  }
+}

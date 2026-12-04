@@ -1,0 +1,298 @@
+
+.manajemen-pembayaran {
+  padding: 24px;
+  color: #1f2937;
+}
+
+.pembayaran-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.pembayaran-header h2 {
+  margin: 0 0 8px;
+  color: #14532d;
+  font-size: 24px;
+}
+
+.pembayaran-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.btn-tambah-pembayaran,
+.btn-simpan-pembayaran {
+  background: #15803d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn-tambah-pembayaran:hover,
+.btn-simpan-pembayaran:hover {
+  background: #166534;
+}
+
+.form-pembayaran-card,
+.pembayaran-table-card {
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.form-pembayaran-card h3,
+.pembayaran-table-header h3 {
+  margin: 0 0 18px;
+  color: #14532d;
+  font-size: 18px;
+}
+
+.form-pembayaran-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.form-group-full {
+  grid-column: 1 / -1;
+}
+
+.form-group label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #fff;
+  color: #1f2937;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #16a34a;
+  box-shadow: 0 0 0 3px rgba(22, 163, 74, 0.12);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-pembayaran-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-batal-pembayaran {
+  background: #e2e8f0;
+  color: #334155;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pembayaran-table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 14px;
+}
+
+.pembayaran-table-header h3 {
+  margin-bottom: 0;
+}
+
+.pembayaran-table-header span {
+  background: #dcfce7;
+  color: #166534;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pembayaran-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.pembayaran-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 950px;
+}
+
+.pembayaran-table th {
+  background: #f0fdf4;
+  color: #166534;
+  text-align: left;
+  padding: 13px 12px;
+  font-size: 13px;
+  border-bottom: 1px solid #bbf7d0;
+  white-space: nowrap;
+}
+
+.pembayaran-table td {
+  padding: 13px 12px;
+  border-bottom: 1px solid #e2e8f0;
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+.pembayaran-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.nominal-pembayaran {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-pembayaran {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-menunggu {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-disetujui {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.status-ditolak {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.catatan-penolakan {
+  max-width: 180px;
+  margin: 6px 0 0;
+  color: #991b1b;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.aksi-pembayaran {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-width: 180px;
+}
+
+.aksi-pembayaran button {
+  border: none;
+  border-radius: 6px;
+  padding: 7px 9px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.btn-setujui {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.btn-setujui:hover {
+  background: #bbf7d0;
+}
+
+.btn-tolak {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.btn-tolak:hover {
+  background: #fecaca;
+}
+
+.btn-edit-pembayaran {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.btn-edit-pembayaran:hover {
+  background: #bfdbfe;
+}
+
+.btn-hapus-pembayaran {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.btn-hapus-pembayaran:hover {
+  background: #e2e8f0;
+}
+
+.pembayaran-empty,
+.pembayaran-loading {
+  text-align: center;
+  padding: 30px;
+  color: #64748b;
+}
+
+@media (max-width: 768px) {
+  .manajemen-pembayaran {
+    padding: 14px;
+  }
+
+  .pembayaran-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .form-pembayaran-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-group-full {
+    grid-column: auto;
+  }
+
+  .form-pembayaran-actions {
+    flex-direction: column;
+  }
+
+  .btn-simpan-pembayaran,
+  .btn-batal-pembayaran {
+    width: 100%;
+  }
+}

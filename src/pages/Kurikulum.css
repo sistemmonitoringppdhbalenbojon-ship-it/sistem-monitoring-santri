@@ -1,0 +1,156 @@
+
+.kurikulum-page {
+  background: #e3e6ec;
+  min-height: 100vh;
+}
+
+.kurikulum-container {
+  max-width: 1100px;
+  margin: 35px auto;
+  padding: 0 20px 60px;
+}
+
+/* INTRO */
+.kurikulum-intro {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.kurikulum-intro h2 {
+  color: #047857;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.kurikulum-intro p {
+  color: #64748b;
+  line-height: 1.7;
+  max-width: 700px;
+  margin: auto;
+}
+
+/* GRID */
+.kurikulum-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+/* CARD */
+.kurikulum-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.kurikulum-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.09);
+}
+
+/* HEADER CARD */
+.kurikulum-card-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 22px;
+  color: white;
+}
+
+.ula .kurikulum-card-header {
+  background: linear-gradient(135deg, #059669, #047857);
+}
+
+.wustho .kurikulum-card-header {
+  background: linear-gradient(135deg, #0284c7, #0369a1);
+}
+
+.ulya .kurikulum-card-header {
+  background: linear-gradient(135deg, #334155, #1e293b);
+}
+
+.kurikulum-icon {
+  font-size: 30px;
+}
+
+.kurikulum-card-header h3 {
+  margin: 0 0 5px;
+  font-size: 19px;
+}
+
+.kurikulum-card-header p {
+  margin: 0;
+  font-size: 13px;
+  opacity: 0.85;
+}
+
+/* BODY */
+.kurikulum-card-body {
+  padding: 22px;
+}
+
+.kurikulum-card-body h4 {
+  color: #047857;
+  font-size: 15px;
+  margin: 0 0 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.kurikulum-card-body ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mapel-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: #475569;
+  line-height: 1.6;
+  margin-bottom: 13px;
+  font-size: 14px;
+}
+
+.mapel-bullet {
+  color: #059669;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.mapel-empty {
+  color: #94a3b8;
+  font-style: italic;
+  font-size: 14px;
+}
+
+/* LOADING */
+.kurikulum-loading {
+  text-align: center;
+  padding: 50px 15px;
+  color: #64748b;
+}
+
+/* RESPONSIVE */
+@media (max-width: 850px) {
+  .kurikulum-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .kurikulum-container {
+    margin: 25px auto;
+  }
+
+  .kurikulum-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .kurikulum-intro h2 {
+    font-size: 21px;
+  }
+}

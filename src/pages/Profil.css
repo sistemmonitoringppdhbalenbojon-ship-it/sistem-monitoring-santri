@@ -1,0 +1,288 @@
+
+.profil-page {
+  min-height: 100vh;
+  background: #f5faf6;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  color: #1e293b;
+}
+
+.profil-page * {
+  box-sizing: border-box;
+}
+
+/* ================= HEADER HIJAU ================= */
+
+.profil-hero {
+  background: linear-gradient(120deg, #065f46, #059669, #10a875);
+  padding: 13px 5%;
+  position: relative;
+  overflow: hidden;
+}
+
+.profil-hero::after {
+  content: '';
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  right: 8%;
+  top: -140px;
+  box-shadow:
+    0 0 0 30px rgba(255, 255, 255, 0.04),
+    0 0 0 60px rgba(255, 255, 255, 0.03);
+}
+
+.profil-hero-inner {
+  max-width: 1150px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Tombol Kembali */
+
+.profil-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+  color: white;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.profil-back:hover {
+  background: white;
+  color: #047857;
+}
+
+/* Judul Header */
+
+.profil-hero-title {
+  flex: 1;
+  color: white;
+  text-align: center;
+  padding-right: 160px;
+}
+
+.profil-hero-title h1 {
+  font-size: 22px;
+  margin: 0 0 4px;
+  font-weight: 700;
+}
+
+.profil-hero-title p {
+  margin: 0;
+  font-size: 12px;
+  color: #d1fae5;
+  line-height: 1.5;
+}
+
+/* ================= KONTEN PROFIL ================= */
+
+.profil-content {
+  max-width: 1050px;
+  margin: 25px auto 35px;
+  padding: 0 20px;
+}
+
+.profil-card {
+  display: grid;
+  grid-template-columns: 290px 1fr;
+  gap: 28px;
+  align-items: center;
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  border: 1px solid #e5eee8;
+  box-shadow: 0 8px 25px rgba(15, 80, 50, 0.06);
+}
+
+/* Foto Pengasuh */
+
+.profil-photo-wrap {
+  position: relative;
+  padding: 9px;
+  background: #e8f5ec;
+  border-radius: 16px;
+}
+
+.profil-photo {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 11px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.profil-photo-label {
+  position: absolute;
+  bottom: 18px;
+  left: 17px;
+  right: 17px;
+  background: rgba(6, 95, 70, 0.93);
+  color: white;
+  text-align: center;
+  padding: 10px 7px;
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Biografi */
+
+.profil-tag {
+  display: inline-block;
+  background: #e7f6ec;
+  color: #047857;
+  padding: 7px 12px;
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.profil-name {
+  color: #065f46;
+  font-size: 24px;
+  line-height: 1.35;
+  margin: 0 0 6px;
+  font-weight: 700;
+}
+
+.profil-position {
+  color: #c18b32;
+  font-size: 13px;
+  font-weight: 700;
+  margin: 0 0 15px;
+}
+
+.profil-divider {
+  width: 48px;
+  height: 4px;
+  background: #d6a64d;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.profil-bio {
+  color: #526174;
+  font-size: 13px;
+  line-height: 1.85;
+  text-align: justify;
+  margin: 0;
+}
+
+.profil-quote {
+  margin-top: 17px;
+  padding: 12px 15px;
+  border-left: 4px solid #d6a64d;
+  background: #f5faf6;
+  border-radius: 0 9px 9px 0;
+  color: #047857;
+  font-size: 12px;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 768px) {
+  .profil-hero {
+    padding: 12px 18px;
+  }
+
+  .profil-hero-inner {
+    gap: 12px;
+  }
+
+  .profil-back {
+    font-size: 11px;
+    padding: 8px 11px;
+  }
+
+  .profil-hero-title {
+    padding-right: 0;
+  }
+
+  .profil-hero-title h1 {
+    font-size: 19px;
+  }
+
+  .profil-content {
+    margin: 18px auto 28px;
+    padding: 0 14px;
+  }
+
+  .profil-card {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 18px;
+  }
+
+  .profil-photo-wrap {
+    max-width: 300px;
+    width: 100%;
+    margin: auto;
+  }
+
+  .profil-photo {
+    height: 300px;
+  }
+
+  .profil-name {
+    font-size: 22px;
+  }
+
+  .profil-bio {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+}
+
+/* ================= HP KECIL ================= */
+
+@media (max-width: 480px) {
+  .profil-hero-inner {
+    gap: 10px;
+  }
+
+  .profil-back {
+    font-size: 10px;
+    padding: 7px 9px;
+    gap: 5px;
+  }
+
+  .profil-hero-title h1 {
+    font-size: 16px;
+  }
+
+  .profil-hero-title p {
+    font-size: 10px;
+  }
+
+  .profil-card {
+    padding: 14px;
+  }
+
+  .profil-photo {
+    height: 270px;
+  }
+
+  .profil-name {
+    font-size: 20px;
+  }
+}

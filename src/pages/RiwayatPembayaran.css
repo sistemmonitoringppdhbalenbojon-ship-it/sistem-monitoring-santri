@@ -1,0 +1,553 @@
+
+.riwayat-pembayaran-page {
+  min-height: 100vh;
+  padding-bottom: 35px;
+  background: #f4f8f6;
+  color: #1e293b;
+}
+
+.riwayat-pembayaran-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 25px;
+}
+
+/* HEADER */
+
+.riwayat-page-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.riwayat-subtitle {
+  display: inline-block;
+  color: #059669;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+}
+
+.riwayat-page-heading h1 {
+  margin: 0 0 8px;
+  color: #1e293b;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.riwayat-page-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.riwayat-heading-icon {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 16px;
+  background: #d1fae5;
+  font-size: 27px;
+  flex-shrink: 0;
+}
+
+/* TAGIHAN BULAN INI */
+
+.tagihan-bulan-card {
+  padding: 25px;
+  margin-bottom: 25px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.04);
+}
+
+.tagihan-bulan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.tagihan-subtitle {
+  display: inline-block;
+  color: #059669;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  margin-bottom: 8px;
+}
+
+.tagihan-bulan-header h2 {
+  margin: 0 0 7px;
+  color: #1e293b;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.tagihan-bulan-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.tagihan-header-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 14px;
+  background: #ecfdf5;
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.tagihan-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.tagihan-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  transition: all 0.2s ease;
+}
+
+.tagihan-item:hover {
+  background: #f0fdf4;
+  border-color: #a7f3d0;
+}
+
+.tagihan-item-left {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+}
+
+.tagihan-item-icon {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 13px;
+  font-size: 23px;
+  flex-shrink: 0;
+}
+
+.makan-icon {
+  background: #fef3c7;
+}
+
+.syariah-icon {
+  background: #dbeafe;
+}
+
+.tagihan-item-info h3 {
+  margin: 0 0 6px;
+  color: #1e293b;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.tagihan-item-info p {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.tagihan-item-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.tagihan-label {
+  color: #ef4444;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.tagihan-nominal {
+  margin: 0;
+  color: #ef4444;
+  font-size: 18px;
+  font-weight: 900;
+}
+
+.tagihan-status-lunas {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #dcfce7;
+  color: #166534;
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.tagihan-status-lunas span {
+  font-size: 14px;
+}
+
+/* RIWAYAT SECTION */
+
+.riwayat-list-section {
+  padding: 25px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.03);
+}
+
+.riwayat-list-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.riwayat-list-heading h2 {
+  margin: 0 0 7px;
+  color: #1e293b;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.riwayat-list-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* TAB */
+
+.riwayat-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 20px;
+  padding: 6px;
+  background: #f1f5f9;
+  border-radius: 12px;
+}
+
+.riwayat-tab {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 13px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.riwayat-tab:hover {
+  color: #047857;
+  background: #ecfdf5;
+}
+
+.riwayat-tab.active {
+  color: white;
+  background: #059669;
+  box-shadow: 0 4px 10px rgba(5, 150, 105, 0.15);
+}
+
+/* PAYMENT LIST */
+
+.riwayat-payment-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.riwayat-payment-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: white;
+  transition: all 0.2s ease;
+}
+
+.riwayat-payment-card:hover {
+  border-color: #a7f3d0;
+  background: #fcfffd;
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.06);
+  transform: translateY(-2px);
+}
+
+.riwayat-payment-left {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  min-width: 0;
+}
+
+.riwayat-payment-icon {
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 13px;
+  background: #ecfdf5;
+  font-size: 23px;
+  flex-shrink: 0;
+}
+
+.riwayat-payment-info {
+  min-width: 0;
+}
+
+.riwayat-payment-info h3 {
+  margin: 0 0 8px;
+  color: #1e293b;
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.riwayat-payment-date {
+  margin: 0;
+  color: #64748b;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.riwayat-payment-note {
+  margin: 7px 0 0;
+  color: #b45309;
+  font-size: 12px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.riwayat-payment-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 9px;
+  flex-shrink: 0;
+}
+
+.riwayat-payment-right h3 {
+  margin: 0;
+  color: #059669;
+  font-size: 18px;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.riwayat-lunas-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #dcfce7;
+  color: #166534;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.riwayat-lunas-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #16a34a;
+}
+
+/* EMPTY STATE */
+
+.riwayat-empty {
+  padding: 45px 20px;
+  text-align: center;
+}
+
+.riwayat-empty-icon {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 15px;
+  border-radius: 17px;
+  background: #ecfdf5;
+  font-size: 28px;
+}
+
+.riwayat-empty h3 {
+  margin: 0 0 8px;
+  color: #334155;
+  font-size: 17px;
+}
+
+.riwayat-empty p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+/* LOADING */
+
+.riwayat-loading {
+  padding: 40px 20px;
+  text-align: center;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.riwayat-spinner {
+  width: 30px;
+  height: 30px;
+  margin: 0 auto 12px;
+  border: 3px solid #d1fae5;
+  border-top-color: #059669;
+  border-radius: 50%;
+  animation: riwayat-spin 0.8s linear infinite;
+}
+
+@keyframes riwayat-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .riwayat-pembayaran-container {
+    padding: 18px 15px;
+  }
+
+  .riwayat-page-heading h1 {
+    font-size: 23px;
+  }
+
+  .tagihan-bulan-card {
+    padding: 18px;
+  }
+
+  .tagihan-item {
+    padding: 14px;
+  }
+
+  .riwayat-list-section {
+    padding: 18px;
+  }
+
+  .riwayat-payment-card {
+    padding: 15px;
+    gap: 12px;
+  }
+
+  .riwayat-payment-left {
+    gap: 10px;
+  }
+
+  .riwayat-payment-icon {
+    width: 42px;
+    height: 42px;
+    font-size: 20px;
+  }
+
+  .riwayat-payment-info h3 {
+    font-size: 13px;
+  }
+
+  .riwayat-payment-right h3 {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .riwayat-page-heading h1 {
+    font-size: 21px;
+  }
+
+  .riwayat-heading-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 23px;
+  }
+
+  .tagihan-item-left {
+    gap: 8px;
+  }
+
+  .tagihan-item-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 19px;
+  }
+
+  .tagihan-item-info h3 {
+    font-size: 13px;
+  }
+
+  .tagihan-item-info p {
+    font-size: 11px;
+  }
+
+  .tagihan-nominal {
+    font-size: 14px;
+  }
+
+  .tagihan-status-lunas {
+    padding: 6px 8px;
+    font-size: 10px;
+  }
+
+  .riwayat-tabs {
+    gap: 6px;
+  }
+
+  .riwayat-tab {
+    padding: 11px 6px;
+    font-size: 11px;
+  }
+
+  .riwayat-payment-card {
+    align-items: flex-start;
+  }
+
+  .riwayat-payment-right h3 {
+    font-size: 13px;
+  }
+
+  .riwayat-lunas-badge {
+    font-size: 10px;
+    padding: 4px 7px;
+  }
+}
