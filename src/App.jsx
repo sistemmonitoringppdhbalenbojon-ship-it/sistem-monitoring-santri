@@ -84,7 +84,7 @@ function MainLayout({ children }) {
 
 function App() {
   return (
-    <Router>
+        <Router basename="/sistem-monitoring-santri">
       <Routes>
         {/* ================= AREA PUBLIK ================= */}
         <Route path="/" element={<Beranda />} />
